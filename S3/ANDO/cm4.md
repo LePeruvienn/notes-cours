@@ -14,7 +14,7 @@ $$
 y = \hat a x + \hat b
 $$
 
-avec $\hat a = \frac{\hat S_{x,y}}{s_x}$ et $\hat b = \bar y - \hat a \bar x$
+avec $\hat a = \frac{\hat S_{x,y}}{S^2_x}$ et $\hat b = \bar y - \hat a \bar x$
 
 De même dans l'équationn de la droite des moindres carrées de $x$ en $y$ : 
 
