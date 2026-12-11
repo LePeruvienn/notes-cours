@@ -1,5 +1,3 @@
-# 
-
 ## Vecteurs propres et valeurs propres
 
 ### Direction et importances

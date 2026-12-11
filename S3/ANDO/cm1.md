@@ -1,5 +1,15 @@
 # Introduction et rappels de la statistique
 
+## Introduction
+
+[pydio](https://pydio.ensiie.fr/public/020dd1)
+
+Mot de passe :
+
+```
+ANDO2026
+```
+
 ## Utilisation des données
 
 - Vente, marketing
