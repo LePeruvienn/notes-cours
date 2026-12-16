@@ -1,0 +1,24 @@
+# Optimisation Quatratique
+
+Soit le problème d'otpilisation quatratique (POQ) suivant :
+
+$$
+{min}_{x \in R^n} \ q(x), \ \ q(x) = \frac{1}{2}<Ax, x> - <B,x>
+$$
+
+- $A$ est une amtrice de taille $n \times n$  sumétrique et semi-défini positive.
+- $B$ est un vecteur de $R^n$.
+
+On peut aussi &écrire la fonction quatratique $q$ de cette façon :
+
+
+$$
+q(x) = \frac{1}{2} \sum^n_{i = 1} a_{i,i} x_i^2 
++ \frac{1}{2} \sum_{i \ne j} a_{i,j} x_i x_j
++ \sum^n_{i = 1} b_i x_i
+$$
+
+### Solution générale
+
+
+
