@@ -149,7 +149,7 @@ Ils sont tous supérieur à zéro donc $A \succ 0$.
 
 On as alosr :
 
-$\nabla q(x) = Ax^* - B \Leftrightarrow x^* = A^{-1} B$
+Ax^* - B = 0 \Leftrightarrow x^* = A^{-1} B$
 
 On calcul $A^{-1}$
 
